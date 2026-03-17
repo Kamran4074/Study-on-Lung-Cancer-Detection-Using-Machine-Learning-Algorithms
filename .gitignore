@@ -1,0 +1,26 @@
+# ─── Environment variables ──────────────────────────────────
+.env
+
+# ─── Markdown files (except README.md) ──────────────────────
+*.md
+!README.md
+
+# ─── Text files ─────────────────────────────────────────────
+*.txt
+
+# ─── Python virtual environment ─────────────────────────────
+.venv/
+venv/
+env/
+
+# ─── Jupyter checkpoints ────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── Python cache ───────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+
+# ─── OS files ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
